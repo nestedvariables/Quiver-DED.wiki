@@ -1,1 +1,1 @@
-Welcome to the Quiver wiki!
+Hey! This is the wiki. It's super cool right now, no need for compliments :P
