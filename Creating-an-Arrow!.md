@@ -14,7 +14,7 @@ Making an Arrow is very simple! However, you should know Java quite well before 
 8. It's time to build the `ArrowBuilder`! Under the listener register line, type `arrow = builder.build()`. This will register everything and allow the Arrow to work on startup!
 9. Home stretch. Export the JAR file (no need to pack dependencies into it) and put it in Quiver's `arrows` folder. Start up Quiver and.... BAM 💥.
 
-## 📋 Or, if your like copy-pasting, here's the full code :P
+### 📋 Or, if you like copy-pasting...
 ```java
 package com.example.StarterArrow;
 
