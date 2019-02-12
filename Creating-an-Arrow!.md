@@ -24,7 +24,7 @@ import nestedvar.Quiver.arrow.ArrowObject;
 
 public class StarterArrow implements Arrow {
 
-	ArrowObject arrow;
+	public static ArrowObject arrow;
 	
         // Ran when the Arrow is started
 	public void load() {
