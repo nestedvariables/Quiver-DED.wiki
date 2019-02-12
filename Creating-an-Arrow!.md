@@ -26,7 +26,6 @@ public class StarterArrow implements Arrow {
 
 	ArrowObject arrow;
 	
-	@Override
 	public void load() {
 		ArrowBuilder builder = new ArrowBuilder(
 			"Sample Arrow", 
@@ -38,7 +37,6 @@ public class StarterArrow implements Arrow {
 		arrow = builder.build();
 	}
 
-	@Override
 	public void unload() {
 		System.out.println("Unloaded!");
 	}
