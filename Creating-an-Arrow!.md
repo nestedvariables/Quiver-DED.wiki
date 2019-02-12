@@ -1,5 +1,5 @@
 # 🔌 What can these fandangled Arrows even do?
-Well, fellow human, let me tell you all about it. Arrows can do literally anything a Discord bot can do! Every single Arrow gets access to the _super secret Quiver Arrow library___ as well as all of [Discord JDA](https://github.com/DV8FromTheWorld/JDA) (Quiver's Discord wrapper)! That means Arrows can be very powerful and add totally new features to Quiver with ease!
+Well, fellow human, let me tell you all about it. Arrows can do literally anything a Discord bot can do! Every single Arrow gets access to the _super secret Quiver Arrow library_ as well as all of [Discord JDA](https://github.com/DV8FromTheWorld/JDA) (Quiver's Discord wrapper)! That means Arrows can be very powerful and add totally new features to Quiver with ease!
 
 # 🏹 Gee, that's amazing! How do I make one?
 Making an Arrow is very simple! However, you should know Java quite well before making one since the process involves writing Java code. So, fire up an IDE of your choice (or heck, even use a text editor), and make a new class for your Arrow. 
