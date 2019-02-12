@@ -28,9 +28,14 @@ public class StarterArrow implements Arrow {
 	
 	@Override
 	public void load() {
-		ArrowBuilder builder = new ArrowBuilder("Sample Arrow", "A template for Arrows!", "Mykyta", "1.0");
-                builder.addListener(new StarterListener());		
-                arrow = builder.build();
+		ArrowBuilder builder = new ArrowBuilder(
+			"Sample Arrow", 
+			"A template for Arrows!", 
+			"Mykyta", 
+			"1.0"
+		);
+		builder.addListener(new StarterListener());
+		arrow = builder.build();
 	}
 
 	@Override
@@ -38,7 +43,6 @@ public class StarterArrow implements Arrow {
 		System.out.println("Unloaded!");
 	}
 }
-
 ```
 
 # 🎯 Now what?
