@@ -9,7 +9,7 @@ Making an Arrow is very simple! However, you should know Java quite well before 
 3. Create a new `ArrowObject` and name it something like `arrow`.
 4. Let's make two new methods. Make one called `load()` and the other called `unload()`. These run whenever you... well, it's self explanatory really.
 5. Alright, let's make an `ArrowBuilder`. Create one by typing `ArrowBuilder builder = new ArrowBuilder("name", "description", "author", "version");` inside of `load()`. Fill in `name`, `description`, `author`, and `version` with information about your Arrow.
-6. Let's add a listener in a new class! Learn how to do that [here](https://youtu.be/jGrD8AZfTig) (it's a standard [Discord JDA](https://nestedvariables.tk/quiver) thing).
+6. Let's add a listener in a new class! Learn how to do that [here](https://youtu.be/jGrD8AZfTig) (it's a standard [Discord JDA](https://nestedvariables.tk/quiver) thing... also _shameless plug_).
 7. Now, register that new listener class by typing `builder.addListener(new nameOfListenerClass())` right under your `ArrowBuilder`. This will register the listener with Quiver.
 8. It's time to build the `ArrowBuilder`! Under the listener register line, type `arrow = builder.build()`. This will register everything and allow the Arrow to work on startup!
 9. Home stretch. Export the JAR file (no need to pack dependencies into it) and put it in Quiver's `arrows` folder. Start up Quiver and.... BAM 💥.
