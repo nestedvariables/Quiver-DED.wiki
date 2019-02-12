@@ -26,6 +26,7 @@ public class StarterArrow implements Arrow {
 
 	ArrowObject arrow;
 	
+        // Ran when the Arrow is started
 	public void load() {
 		ArrowBuilder builder = new ArrowBuilder(
 			"Sample Arrow", 
@@ -37,6 +38,7 @@ public class StarterArrow implements Arrow {
 		arrow = builder.build();
 	}
 
+        // Ran when the Arrow is shutting down
 	public void unload() {
 		System.out.println("Unloaded!");
 	}
