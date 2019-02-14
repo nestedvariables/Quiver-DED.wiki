@@ -46,4 +46,4 @@ public class StarterArrow implements Arrow {
 ```
 
 # 🎯 Now what?
-Now that you've made your _glorious_ Arrow, you can share it with the world! Visit the [Arrow repository]("Coming Soon!") that we have set up for Quiver and you'll be able to upload it there. If you'd like to use your custom Arrow with a non-self-hosted version of Quiver, you can get Quiver Bullseye (coming soon) and get the ability to upload custom arrows for any one of your servers!
+Now that you've made your _glorious_ Arrow, you can share it with the world! Visit the [Arrow repository](https://nestedvariables.tk "Coming Soon!") that we have set up for Quiver and you'll be able to upload it there. If you'd like to use your custom Arrow with a non-self-hosted version of Quiver, you can get [Quiver Bullseye](https://nestedvariables.tk "Coming Soon!") and get the ability to upload custom arrows for any one of your servers!
