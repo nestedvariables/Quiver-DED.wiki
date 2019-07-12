@@ -1,1 +1,1 @@
-![Quiver banner :P](https://nestedvariables.tk/quiver/assets/Quiver-Banner.png)
+![Quiver banner :P](https://entity.nestedvar.dev/quiver/assets/Quiver-Banner.png)
